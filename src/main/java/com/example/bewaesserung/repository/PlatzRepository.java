@@ -9,6 +9,8 @@ import java.util.List;
 @Repository
 public interface PlatzRepository extends JpaRepository<Platz, Long> {
 
+    List<Platz> findByLocationOrderByRowAscColumnAsc(String location);
+
     // Alle Plätze eines bestimmten Bereichs finden (z.B. "DURIAN", "GARDEN", "MIDDLE_AREA")
     List<Platz> findByBereich(String bereich);
 

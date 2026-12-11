@@ -588,6 +588,24 @@
         }
     }
 
+    function formatVal(v, suffix = "") {
+        return (v === null || v === undefined) ? "–" : `${v}${suffix}`;
+    }
+
+    function render7In1Badges(p) {
+        return `
+    <div class="sensor-7in1">
+      <span>N: ${formatVal(p.stickstoff)}</span>
+      <span>P: ${formatVal(p.phosphor)}</span>
+      <span>K: ${formatVal(p.kalium)}</span>
+      <span>pH: ${formatVal(p.phWert)}</span>
+      <span>EC: ${formatVal(p.ecWert)}</span>
+      <span>35cm: ${formatVal(p.feuchte35cm, "%")}</span>
+      <span>T35: ${formatVal(p.temp35cm, "°C")}</span>
+    </div>
+  `;
+    }
+
     ladePlatzStatus();
     ladeAllePlaetze();
     setInterval(ladePlatzStatus, 5000);

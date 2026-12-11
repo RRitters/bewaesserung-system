@@ -75,6 +75,39 @@ public class Platz {
     @Column(name = "LONGITUDE")
     private Double longitude;
 
+    @Column(name = "LOCATION")
+    private String location;
+
+    @Column(name = "ROW_NR")
+    private Integer row;
+
+    @Column(name = "COLUMN_NR")
+    private Integer column;
+
+    public String getLocation() {
+        return location;
+    }
+
+    public void setLocation(String location) {
+        this.location = location;
+    }
+
+    public Integer getRow() {
+        return row;
+    }
+
+    public void setRow(Integer row) {
+        this.row = row;
+    }
+
+    public Integer getColumn() {
+        return column;
+    }
+
+    public void setColumn(Integer column) {
+        this.column = column;
+    }
+
     public Double getLatitude() {
         return latitude;
     }
